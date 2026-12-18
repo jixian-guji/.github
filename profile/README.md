@@ -1,0 +1,134 @@
+<div align="center">
+
+# 集贤古籍工程
+
+### 集天下贤士，校古今典籍
+
+让浩如烟海的中国古籍，在众人合力下变成一套**可读、可校、可传**的电子版大典。
+
+<br>
+
+> **34 个仓库 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 10 万页**
+
+</div>
+
+---
+
+## 书影
+
+六部代表作扉页，竖排右起、棕色版框、书口鱼尾、钤印句读。图片随访客主题自动切换明暗。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/book-shadow-dark.png">
+  <img alt="史记、汉书、后汉书、三国志、晋书、明史六部代表作扉页并排书影" src="images/book-shadow.png" width="100%">
+</picture>
+
+<details>
+<summary>成品总目录（24 部正史 + 通鉴群经全表）</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/catalog-dark.png">
+  <img alt="集贤古籍工程成品总目录" src="images/catalog.png" width="100%">
+</picture>
+
+</details>
+
+---
+
+## 我们做什么
+
+古籍电子化，多数停在「能读」：横排、简体、白底黑字——内容在，书没了。
+
+集贤古籍工程做的是**成品级竖排电子版**：不是扫描影印，而是每个字重新录入、重新断句、重新排版，尽可能还原古籍的阅读形态。
+
+- 竖排右起，筒子页双半叶装帧
+- 棕色版框与书口，书名章题合并于鱼尾下
+- 正文每列 21 字，句读圆圈零宽悬挂
+- 独立全书总目，页码从成品书口回查
+- 经传分层（如春秋三传、素问经注），层级分明
+
+技术栈为 XeLaTeX + xeCJK + flowfram，核心版式沉淀为 `zhvt-classic` 模板，**全部成品共用一套体例**。每条体例、每道工序都写成可复现的脚本与母本，后来者照着做即可。
+
+## 缘起
+
+「集贤」取自唐代**集贤殿书院**——朝廷聚天下贤士校雠典籍、搜辑遗书、辨章学术之所。千余年后，我们把这件事搬到 GitHub：不再限于一馆一阁，任何爱好者都能认领一部书、校一段文字、修一叶版式。
+
+单靠一两人，一辈子也排不完一部《四库》。但如果把标点、校勘、LaTeX 排版、验收拆成可复制的工序，让更多人各认领一本、照样板施工，这个工程就能一点一点长成真正的资源库——这正是「集贤」二字的本意。
+
+---
+
+## 二十四史（24 部）
+
+| # | 书名 | 卷数 | 页数 | 仓库 |
+|--:|---|--:|--:|---|
+| 1 | 史记 | 130 | 1,691 | [shiji-zhvt](https://github.com/jixian-guji/shiji-zhvt) |
+| 2 | 汉书 | 120 | 2,166 | [hanshu-zhvt](https://github.com/jixian-guji/hanshu-zhvt) |
+| 3 | 后汉书 | 120 | 2,342 | [houhanshu-zhvt](https://github.com/jixian-guji/houhanshu-zhvt) |
+| 4 | 三国志 | 65 | 1,099 | [sanguozhi-zhvt](https://github.com/jixian-guji/sanguozhi-zhvt) |
+| 5 | 晋书 | 130 | 3,236 | [jinshu-zhvt](https://github.com/jixian-guji/jinshu-zhvt) |
+| 6 | 宋书 | 100 | 2,227 | [songshu-zhvt](https://github.com/jixian-guji/songshu-zhvt) |
+| 7 | 南齐书 | 59 | 864 | [nanqishu-zhvt](https://github.com/jixian-guji/nanqishu-zhvt) |
+| 8 | 梁书 | 56 | 794 | [liangshu-zhvt](https://github.com/jixian-guji/liangshu-zhvt) |
+| 9 | 陈书 | 36 | 442 | [chenshu-zhvt](https://github.com/jixian-guji/chenshu-zhvt) |
+| 10 | 魏书 | 130 | 2,701 | [weishu-zhvt](https://github.com/jixian-guji/weishu-zhvt) |
+| 11 | 北齐书 | 50 | 571 | [beiqishu-zhvt](https://github.com/jixian-guji/beiqishu-zhvt) |
+| 12 | 周书 | 50 | 715 | [zhoushu-zhvt](https://github.com/jixian-guji/zhoushu-zhvt) |
+| 13 | 隋书 | 85 | 1,893 | [suishu-zhvt](https://github.com/jixian-guji/suishu-zhvt) |
+| 14 | 南史 | 80 | 1,896 | [nanshi-zhvt](https://github.com/jixian-guji/nanshi-zhvt) |
+| 15 | 北史 | 100 | 2,947 | [beishi-zhvt](https://github.com/jixian-guji/beishi-zhvt) |
+| 16 | 旧唐书 | 200 | 5,405 | [jiutangshu-zhvt](https://github.com/jixian-guji/jiutangshu-zhvt) |
+| 17 | 新唐书 | 225 | 4,625 | [xintangshu-zhvt](https://github.com/jixian-guji/xintangshu-zhvt) |
+| 18 | 旧五代史 | 150 | 1,675 | [jiuwudaishi-zhvt](https://github.com/jixian-guji/jiuwudaishi-zhvt) |
+| 19 | 新五代史 | 74 | 813 | [xinwudaishi-zhvt](https://github.com/jixian-guji/xinwudaishi-zhvt) |
+| 20 | 宋史 | 496 | 12,433 | [songshi-zhvt](https://github.com/jixian-guji/songshi-zhvt) |
+| 21 | 辽史 | 116 | 973 | [liaoshi-zhvt](https://github.com/jixian-guji/liaoshi-zhvt) |
+| 22 | 金史 | 135 | 2,558 | [jinshi-zhvt](https://github.com/jixian-guji/jinshi-zhvt) |
+| 23 | 元史 | 132 | 3,273 | [yuanshi-zhvt](https://github.com/jixian-guji/yuanshi-zhvt) |
+| 24 | 明史 | 332 | 7,458 | [mingshi-zhvt](https://github.com/jixian-guji/mingshi-zhvt) |
+| | **小计** | **3,171** | **64,797** | |
+
+> 页数为成品 PDF 物理页实测值。个别仓库描述中的页数为「半叶」口径（约为物理页两倍），本表已统一。
+
+## 续作与群经（10 部）
+
+| 书名 | 规模 | 页数 | 仓库 |
+|---|--:|--:|---|
+| 清史稿 | 529 卷 · 10 册 + 总目 | — | [qingshigao-zhvt](https://github.com/jixian-guji/qingshigao-zhvt) |
+| 资治通鉴 | 294 卷 · 7 纪 | 7,177 | [zizhitongjian-zhvt](https://github.com/jixian-guji/zizhitongjian-zhvt) |
+| 资治通鉴前编 | — | 109 | [zizhitongjian-qianbian-zhvt](https://github.com/jixian-guji/zizhitongjian-qianbian-zhvt) |
+| 资治通鉴后编 | 184 卷 | 1,004 | [zizhitongjian-houbian-zhvt](https://github.com/jixian-guji/zizhitongjian-houbian-zhvt) |
+| 资治通鉴外纪 | — | 375 | [zizhitongjian-waiji-zhvt](https://github.com/jixian-guji/zizhitongjian-waiji-zhvt) |
+| 续资治通鉴 | 2 纪 | 6,274 | [xuzizhitongjian-zhvt](https://github.com/jixian-guji/xuzizhitongjian-zhvt) |
+| 续资治通鉴长编 | 520 卷 | 18,315 | [xuzizhitongjian-changbian-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbian-zhvt) |
+| 续资治通鉴长编拾补 | 60 卷 | — | [xuzizhitongjian-changbianshubu-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbianshubu-zhvt) |
+| 春秋三传 | 左氏 / 公羊 / 谷梁 | 1,261 | [chunqiu-zhvt](https://github.com/jixian-guji/chunqiu-zhvt) |
+| 黄帝内经素问 | 81 篇 · 经注分层 | 960 | [suwen-zhvt](https://github.com/jixian-guji/suwen-zhvt) |
+
+---
+
+## 如何参与
+
+1. **认领一本书**：在本组织 Issues 按模板开一条「认领」issue——书名、底本来源与授权状态、计划体例、规模估计；维护者确认后开工，避免撞车。
+2. **自备底本**：古籍原文属公有领域，但**现代整理本**（标点、分段、校勘成果）有著作权。请确认所用底本可合法使用；底本 `.txt` 不入库。
+3. **照样板排版**：fork 任一仓库，改生成器，跑通「底本 → tex → xelatex×2 → 目录回查 → 装配 → 验收」全链路。
+4. **提交 PR**：附成品 PDF、母本、脚本、复现说明与验收结果，逐项自查零丢字、零空白页、页码一致、字体内嵌。
+
+验收口径为**像素级比对**：成品与参考版同页 150dpi 渲染后逐像素求差，差异像素为零才算等价复现。
+
+## 版权与字体
+
+- 古籍原文属公有领域；仓库 `.tex` 所录文字以公版原文为底，句读由本项目独立整理，未复制现代点校出版物的文本与标点。
+- 排版源码与成品 PDF 以 **CC BY-NC-SA 4.0** 授权发布。
+- `zhvt-classic.cls` 等模板版权归原作者，按其自有声明授权（个人学习研究免费，经营使用需联系原作者）。
+- 字体不随仓库分发：源明体 GenRyuMin2TW（开源可下载）、黑体 / 仿宋（Windows 系统字体）、方正小篆体（商业，需自行合法获取）。**成品 PDF 已内嵌字体，阅读零依赖。**
+- 底本 `.txt` 一律不入库。
+
+---
+
+<div align="center">
+
+**集天下贤士，校古今典籍。**
+
+GitHub · [jixian-guji](https://github.com/jixian-guji)
+
+</div>
