@@ -8,7 +8,7 @@
 
 <br>
 
-> **34 个仓库 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 10 万页**
+> **35 个仓库 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 10 万页**
 
 </div>
 
@@ -103,6 +103,14 @@
 | 续资治通鉴长编拾补 | 60 卷 | — | [xuzizhitongjian-changbianshubu-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbianshubu-zhvt) |
 | 春秋三传 | 左氏 / 公羊 / 谷梁 | 1,261 | [chunqiu-zhvt](https://github.com/jixian-guji/chunqiu-zhvt) |
 | 黄帝内经素问 | 81 篇 · 经注分层 | 960 | [suwen-zhvt](https://github.com/jixian-guji/suwen-zhvt) |
+
+## 注音别册（1 部）
+
+上述成品统一为竖排无拼音体例；下列为**横排注音别册**——横读左起、逐字标注拼音、每分句居中，属同一工程下的另一条产品线。
+
+| 书名 | 规模 | 页数 | 仓库 |
+|---|--:|--:|---|
+| 楚辞 | 65 篇 · 17 之什 · 逐字注音 | 425 | [chuci-zhvt](https://github.com/jixian-guji/chuci-zhvt) |
 
 ---
 
