@@ -8,7 +8,7 @@
 
 <br>
 
-> **37 个仓库 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 10 万页**
+> **38 个仓库 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 10 万页**
 
 </div>
 
@@ -89,10 +89,11 @@
 
 > 页数为成品 PDF 物理页实测值。个别仓库描述中的页数为「半叶」口径（约为物理页两倍），本表已统一。
 
-## 续作与群经（11 部）
+## 续作与群经（12 部）
 
 | 书名 | 规模 | 页数 | 仓库 |
 |---|--:|--:|---|
+| 四书 | 论语 / 孝经 / 中庸 + 大学三版 · 6 份成品 | 130 | [sishu-zhvt](https://github.com/jixian-guji/sishu-zhvt) |
 | 孟子 | 七篇十四卷 · 298 段 | 103 | [mengzi-zhvt](https://github.com/jixian-guji/mengzi-zhvt) |
 | 清史稿 | 529 卷 · 10 册 + 总目 | — | [qingshigao-zhvt](https://github.com/jixian-guji/qingshigao-zhvt) |
 | 资治通鉴 | 294 卷 · 7 纪 | 7,177 | [zizhitongjian-zhvt](https://github.com/jixian-guji/zizhitongjian-zhvt) |
