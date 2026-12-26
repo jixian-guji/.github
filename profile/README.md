@@ -8,7 +8,7 @@
 
 <br>
 
-> **39 个仓库 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 10 万页**
+> **40 个仓库 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 10 万页**
 
 </div>
 
@@ -45,7 +45,7 @@
 - 棕色版框与书口，书名章题合并于鱼尾下
 - 正文每列 21 字，句读圆圈零宽悬挂
 - 独立全书总目，页码从成品书口回查
-- 经传分层（如春秋三传、素问经注），层级分明
+- 经传分层（如春秋三传、素问经注、水经注经注），层级分明
 
 技术栈为 XeLaTeX + xeCJK + flowfram，核心版式沉淀为 `zhvt-classic` 模板，**全部成品共用一套体例**。每条体例、每道工序都写成可复现的脚本与母本，后来者照着做即可。
 
@@ -89,11 +89,12 @@
 
 > 页数为成品 PDF 物理页实测值。个别仓库描述中的页数为「半叶」口径（约为物理页两倍），本表已统一。
 
-## 续作与群经（13 部）
+## 续作与群经（14 部）
 
 | 书名 | 规模 | 页数 | 仓库 |
 |---|--:|--:|---|
 | 徐霞客遊記 | 46 篇 · 4 册 + 总目 + 全本 | 1,373 | [xuxiake-zhvt](https://github.com/jixian-guji/xuxiake-zhvt) |
+| 水经注 | 40 卷 · 2 册 + 总目 + 全本 · 三层分层 | 757 | [shuijingzhu-zhvt](https://github.com/jixian-guji/shuijingzhu-zhvt) |
 | 四书 | 论语 / 孝经 / 中庸 + 大学三版 · 6 份成品 | 130 | [sishu-zhvt](https://github.com/jixian-guji/sishu-zhvt) |
 | 孟子 | 七篇十四卷 · 298 段 | 103 | [mengzi-zhvt](https://github.com/jixian-guji/mengzi-zhvt) |
 | 清史稿 | 529 卷 · 10 册 + 总目 | — | [qingshigao-zhvt](https://github.com/jixian-guji/qingshigao-zhvt) |
