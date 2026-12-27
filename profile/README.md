@@ -8,7 +8,7 @@
 
 <br>
 
-> **40 个仓库 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 10 万页**
+> **68 个仓库 · 67 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 11.8 万页**
 
 </div>
 
@@ -24,12 +24,9 @@
 </picture>
 
 <details>
-<summary>成品总目录（24 部正史 + 通鉴群经全表）</summary>
+<summary>成品总目录（67 部书）</summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/catalog-dark.png">
-  <img alt="集贤古籍工程成品总目录" src="images/catalog.png" width="100%">
-</picture>
+全部书目、卷数与页数见下方各分类表；每部书的排版细节、验收成绩单与重编方法见其仓库 README。
 
 </details>
 
@@ -89,15 +86,10 @@
 
 > 页数为成品 PDF 物理页实测值。个别仓库描述中的页数为「半叶」口径（约为物理页两倍），本表已统一。
 
-## 续作与群经（14 部）
+## 编年与纪事（8 部）
 
 | 书名 | 规模 | 页数 | 仓库 |
 |---|--:|--:|---|
-| 徐霞客遊記 | 46 篇 · 4 册 + 总目 + 全本 | 1,373 | [xuxiake-zhvt](https://github.com/jixian-guji/xuxiake-zhvt) |
-| 水经注 | 40 卷 · 2 册 + 总目 + 全本 · 三层分层 | 757 | [shuijingzhu-zhvt](https://github.com/jixian-guji/shuijingzhu-zhvt) |
-| 四书 | 论语 / 孝经 / 中庸 + 大学三版 · 6 份成品 | 130 | [sishu-zhvt](https://github.com/jixian-guji/sishu-zhvt) |
-| 孟子 | 七篇十四卷 · 298 段 | 103 | [mengzi-zhvt](https://github.com/jixian-guji/mengzi-zhvt) |
-| 清史稿 | 529 卷 · 10 册 + 总目 | — | [qingshigao-zhvt](https://github.com/jixian-guji/qingshigao-zhvt) |
 | 资治通鉴 | 294 卷 · 7 纪 | 7,177 | [zizhitongjian-zhvt](https://github.com/jixian-guji/zizhitongjian-zhvt) |
 | 资治通鉴前编 | — | 109 | [zizhitongjian-qianbian-zhvt](https://github.com/jixian-guji/zizhitongjian-qianbian-zhvt) |
 | 资治通鉴后编 | 184 卷 | 1,004 | [zizhitongjian-houbian-zhvt](https://github.com/jixian-guji/zizhitongjian-houbian-zhvt) |
@@ -105,8 +97,54 @@
 | 续资治通鉴 | 2 纪 | 6,274 | [xuzizhitongjian-zhvt](https://github.com/jixian-guji/xuzizhitongjian-zhvt) |
 | 续资治通鉴长编 | 520 卷 | 18,315 | [xuzizhitongjian-changbian-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbian-zhvt) |
 | 续资治通鉴长编拾补 | 60 卷 | — | [xuzizhitongjian-changbianshubu-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbianshubu-zhvt) |
-| 春秋三传 | 左氏 / 公羊 / 谷梁 | 1,261 | [chunqiu-zhvt](https://github.com/jixian-guji/chunqiu-zhvt) |
+| 清史稿 | 529 卷 · 10 册 + 总目 | — | [qingshigao-zhvt](https://github.com/jixian-guji/qingshigao-zhvt) |
+
+## 诸子百家与地理（20 部）
+
+| 书名 | 规模 | 页数 | 仓库 |
+|---|--:|--:|---|
+| 水经注 | 40 卷 · 2 册 + 总目 + 全本 · 三层分层 | 757 | [shuijingzhu-zhvt](https://github.com/jixian-guji/shuijingzhu-zhvt) |
+| 读史方舆纪要 | 130 卷 · 26 册 + 总目 | 7,515 | [dushifangyujiyao-zhvt](https://github.com/jixian-guji/dushifangyujiyao-zhvt) |
+| 徐霞客游记 | 46 篇 · 4 册 + 总目 + 全本 | 1,373 | [xuxiake-zhvt](https://github.com/jixian-guji/xuxiake-zhvt) |
+| 孟子 | 七篇十四卷 | 103 | [mengzi-zhvt](https://github.com/jixian-guji/mengzi-zhvt) |
+| 四书 | 论语 / 孝经 / 中庸 + 大学三版 | 130 | [sishu-zhvt](https://github.com/jixian-guji/sishu-zhvt) |
+| 庄子 | 33 篇 | 178 | [zhuangzi-zhvt](https://github.com/jixian-guji/zhuangzi-zhvt) |
+| 列子 | 8 卷 | 85 | [liezzi-zhvt](https://github.com/jixian-guji/liezzi-zhvt) |
+| 韩非子 | 20 卷 55 篇 | 301 | [hanfeizi-zhvt](https://github.com/jixian-guji/hanfeizi-zhvt) |
+| 荀子 | 32 篇 | 200 | [xunzi-zhvt](https://github.com/jixian-guji/xunzi-zhvt) |
+| 墨子 | 15 卷 59 篇 | 226 | [mozi-zhvt](https://github.com/jixian-guji/mozi-zhvt) |
+| 管子 | 24 卷 86 篇 | 366 | [guanzi-zhvt](https://github.com/jixian-guji/guanzi-zhvt) |
+| 吕氏春秋 | 26 卷 138 篇 | 302 | [lvshichunqiu-zhvt](https://github.com/jixian-guji/lvshichunqiu-zhvt) |
+| 淮南子 | 21 卷 | 340 | [huainanzi-zhvt](https://github.com/jixian-guji/huainanzi-zhvt) |
+| 盐铁论 | 60 篇 | 146 | [yantielun-zhvt](https://github.com/jixian-guji/yantielun-zhvt) |
+| 晏子春秋 | 8 卷 215 章 | 124 | [yanzi-zhvt](https://github.com/jixian-guji/yanzi-zhvt) |
+| 抱朴子 | 内篇 20 卷 + 附录 | 235 | [baopuzi-zhvt](https://github.com/jixian-guji/baopuzi-zhvt) |
+| 孙子 | 13 篇 | 22 | [sunzi-zhvt](https://github.com/jixian-guji/sunzi-zhvt) |
+| 吴子 | 6 篇 | 18 | [wuzi-zhvt](https://github.com/jixian-guji/wuzi-zhvt) |
+| 六韬 | 6 卷 60 篇 | 62 | [liutao-zhvt](https://github.com/jixian-guji/liutao-zhvt) |
+| 山海经 | 18 卷 | 109 | [shanhaijing-zhvt](https://github.com/jixian-guji/shanhaijing-zhvt) |
+
+## 经部（2 部）
+
+| 书名 | 规模 | 页数 | 仓库 |
+|---|--:|--:|---|
+| 春秋三传 | 左氏 / 公羊 / 谷梁 · 经传分层 | 1,261 | [chunqiu-zhvt](https://github.com/jixian-guji/chunqiu-zhvt) |
 | 黄帝内经素问 | 81 篇 · 经注分层 | 960 | [suwen-zhvt](https://github.com/jixian-guji/suwen-zhvt) |
+
+## 集部与笔记小说（10 部）
+
+| 书名 | 规模 | 页数 | 仓库 |
+|---|--:|--:|---|
+| 古文观止 | 十二卷 · 2 册 + 总目 | 341 | [guwenzhi-zhvt](https://github.com/jixian-guji/guwenzhi-zhvt) |
+| 战国策 | 十二卷 · 2 册 + 总目 | 341 | [zhanguoce-zhvt](https://github.com/jixian-guji/zhanguoce-zhvt) |
+| 梦溪笔谈 | 26 卷 + 补 + 续 | 284 | [mengxibitan-zhvt](https://github.com/jixian-guji/mengxibitan-zhvt) |
+| 唐诗纪事 | 81 卷 | 1,082 | [tangshijishi-zhvt](https://github.com/jixian-guji/tangshijishi-zhvt) |
+| 搜神记 | — | 155 | [soushenji-zhvt](https://github.com/jixian-guji/soushenji-zhvt) |
+| 陶庵梦忆 | — | 169 | [taoanmengyi-zhvt](https://github.com/jixian-guji/taoanmengyi-zhvt) |
+| 北梦琐言 | — | 235 | [beimengsuoyan-zhvt](https://github.com/jixian-guji/beimengsuoyan-zhvt) |
+| 剧谈录 | 2 卷 | 80 | [jutanhui-zhvt](https://github.com/jixian-guji/jutanhui-zhvt) |
+| 苕溪渔隐丛话 | — | 965 | [tiaoxiyuyin-zhvt](https://github.com/jixian-guji/tiaoxiyuyin-zhvt) |
+| 万历野获编 | — | 1,405 | [wanliyehuobian-zhvt](https://github.com/jixian-guji/wanliyehuobian-zhvt) |
 
 ## 注音别册（2 部）
 
@@ -116,6 +154,8 @@
 |---|--:|--:|---|
 | 诗经 | 305 篇 · 六卷 · 逐字注音 | 506 | [shijing-zhvt](https://github.com/jixian-guji/shijing-zhvt) |
 | 楚辞 | 65 篇 · 17 之什 · 逐字注音 | 425 | [chuci-zhvt](https://github.com/jixian-guji/chuci-zhvt) |
+
+> 另有列女传（lienvzhuan-zhvt）为私有仓库，不在此公开列出。
 
 ---
 
