@@ -8,7 +8,7 @@
 
 <br>
 
-> **69 个仓库 · 68 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 11.8 万页**
+> **73 个仓库 · 72 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 11.9 万页**
 
 </div>
 
@@ -24,7 +24,7 @@
 </picture>
 
 <details>
-<summary>成品总目录（67 部书）</summary>
+<summary>成品总目录（72 部书）</summary>
 
 全部书目、卷数与页数见下方各分类表；每部书的排版细节、验收成绩单与重编方法见其仓库 README。
 
@@ -131,7 +131,7 @@
 | 春秋三传 | 左氏 / 公羊 / 谷梁 · 经传分层 | 1,261 | [chunqiu-zhvt](https://github.com/jixian-guji/chunqiu-zhvt) |
 | 黄帝内经素问 | 81 篇 · 经注分层 | 960 | [suwen-zhvt](https://github.com/jixian-guji/suwen-zhvt) |
 
-## 集部与笔记小说（11 部）
+## 集部与笔记小说（15 部）
 
 | 书名 | 规模 | 页数 | 仓库 |
 |---|--:|--:|---|
@@ -145,7 +145,11 @@
 | 剧谈录 | 2 卷 | 80 | [jutanhui-zhvt](https://github.com/jixian-guji/jutanhui-zhvt) |
 | 苕溪渔隐丛话 | — | 965 | [tiaoxiyuyin-zhvt](https://github.com/jixian-guji/tiaoxiyuyin-zhvt) |
 | 万历野获编 | — | 1,405 | [wanliyehuobian-zhvt](https://github.com/jixian-guji/wanliyehuobian-zhvt) |
-| 说郛 | 一百二十卷 · 七册 + 总目 · 199 卷次 / 2,798,702 字 / 8,228 页 | [shuoyu-zhvt](https://github.com/jixian-guji/shuoyu-zhvt) |
+| 商君書 | 26 篇 · 约 1.98 万字 | 56 | [shangjushu-zhvt](https://github.com/jixian-guji/shangjushu-zhvt) |
+| 公孫龍子 | 6 篇 · 约 3,152 字 | 12 | [gongzilongzi-zhvt](https://github.com/jixian-guji/gongzilongzi-zhvt) |
+| 道德經 | 81 章 · 约 5,454 字 | 30 | [daodejing-zhvt](https://github.com/jixian-guji/daodejing-zhvt) |
+| 潛夫論 | 10 卷 36 篇 · 约 4.52 万字 | 128 | [qianfuzhuan-zhvt](https://github.com/jixian-guji/qianfuzhuan-zhvt) |
+| 慎子 | 8 篇 · 约 6,204 字 | 20 | [shenzi-zhvt](https://github.com/jixian-guji/shenzi-zhvt) |
 
 
 ## 注音别册（2 部）
