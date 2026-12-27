@@ -8,7 +8,7 @@
 
 <br>
 
-> **68 个仓库 · 67 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 11.8 万页**
+> **69 个仓库 · 68 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 11.8 万页**
 
 </div>
 
@@ -131,7 +131,7 @@
 | 春秋三传 | 左氏 / 公羊 / 谷梁 · 经传分层 | 1,261 | [chunqiu-zhvt](https://github.com/jixian-guji/chunqiu-zhvt) |
 | 黄帝内经素问 | 81 篇 · 经注分层 | 960 | [suwen-zhvt](https://github.com/jixian-guji/suwen-zhvt) |
 
-## 集部与笔记小说（10 部）
+## 集部与笔记小说（11 部）
 
 | 书名 | 规模 | 页数 | 仓库 |
 |---|--:|--:|---|
@@ -145,6 +145,7 @@
 | 剧谈录 | 2 卷 | 80 | [jutanhui-zhvt](https://github.com/jixian-guji/jutanhui-zhvt) |
 | 苕溪渔隐丛话 | — | 965 | [tiaoxiyuyin-zhvt](https://github.com/jixian-guji/tiaoxiyuyin-zhvt) |
 | 万历野获编 | — | 1,405 | [wanliyehuobian-zhvt](https://github.com/jixian-guji/wanliyehuobian-zhvt) |
+| 说郛 | 一百二十卷 · 七册 + 总目 · 199 卷次 / 2,798,702 字 / 8,228 页 | [shuoyu-zhvt](https://github.com/jixian-guji/shuoyu-zhvt) |
 
 ## 注音别册（2 部）
 
