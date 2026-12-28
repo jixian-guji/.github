@@ -8,7 +8,7 @@
 
 <br>
 
-> **74 个仓库 · 73 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 12.3 万页**
+> **74 个仓库 · 73 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 12.5 万页**
 
 </div>
 
@@ -96,7 +96,7 @@
 | 资治通鉴外纪 | — | 375 | [zizhitongjian-waiji-zhvt](https://github.com/jixian-guji/zizhitongjian-waiji-zhvt) |
 | 续资治通鉴 | 2 纪 | 6,274 | [xuzizhitongjian-zhvt](https://github.com/jixian-guji/xuzizhitongjian-zhvt) |
 | 续资治通鉴长编 | 520 卷 | 18,315 | [xuzizhitongjian-changbian-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbian-zhvt) |
-| 续资治通鉴长编拾补 | 60 卷 | — | [xuzizhitongjian-changbianshubu-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbianshubu-zhvt) |
+| 续资治通鉴长编拾补 | 60 卷 | 2,246 | [xuzizhitongjian-changbianshubu-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbianshubu-zhvt) |
 | 通鉴纪事本末 | 42 卷 · 纪事本末体 | 4,316 | [tongjianjishibenmo-zhvt](https://github.com/jixian-guji/tongjianjishibenmo-zhvt) |
 | 清史稿 | 529 卷 · 10 册 + 总目 | — | [qingshigao-zhvt](https://github.com/jixian-guji/qingshigao-zhvt) |
 
