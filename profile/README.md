@@ -8,7 +8,7 @@
 
 <br>
 
-> **73 个仓库 · 72 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 11.9 万页**
+> **74 个仓库 · 73 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 12.3 万页**
 
 </div>
 
@@ -24,7 +24,7 @@
 </picture>
 
 <details>
-<summary>成品总目录（72 部书）</summary>
+<summary>成品总目录（73 部书）</summary>
 
 全部书目、卷数与页数见下方各分类表；每部书的排版细节、验收成绩单与重编方法见其仓库 README。
 
@@ -97,6 +97,7 @@
 | 续资治通鉴 | 2 纪 | 6,274 | [xuzizhitongjian-zhvt](https://github.com/jixian-guji/xuzizhitongjian-zhvt) |
 | 续资治通鉴长编 | 520 卷 | 18,315 | [xuzizhitongjian-changbian-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbian-zhvt) |
 | 续资治通鉴长编拾补 | 60 卷 | — | [xuzizhitongjian-changbianshubu-zhvt](https://github.com/jixian-guji/xuzizhitongjian-changbianshubu-zhvt) |
+| 通鉴纪事本末 | 42 卷 · 纪事本末体 | 4,316 | [tongjianjishibenmo-zhvt](https://github.com/jixian-guji/tongjianjishibenmo-zhvt) |
 | 清史稿 | 529 卷 · 10 册 + 总目 | — | [qingshigao-zhvt](https://github.com/jixian-guji/qingshigao-zhvt) |
 
 ## 诸子百家与地理（20 部）
