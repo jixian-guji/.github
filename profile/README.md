@@ -8,7 +8,7 @@
 
 <br>
 
-> **74 个仓库 · 73 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 12.5 万页**
+> **75 个仓库 · 74 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 12.6 万页**
 
 </div>
 
@@ -24,7 +24,7 @@
 </picture>
 
 <details>
-<summary>成品总目录（73 部书）</summary>
+<summary>成品总目录（74 部书）</summary>
 
 全部书目、卷数与页数见下方各分类表；每部书的排版细节、验收成绩单与重编方法见其仓库 README。
 
@@ -132,7 +132,7 @@
 | 春秋三传 | 左氏 / 公羊 / 谷梁 · 经传分层 | 1,261 | [chunqiu-zhvt](https://github.com/jixian-guji/chunqiu-zhvt) |
 | 黄帝内经素问 | 81 篇 · 经注分层 | 960 | [suwen-zhvt](https://github.com/jixian-guji/suwen-zhvt) |
 
-## 集部与笔记小说（15 部）
+## 集部与笔记小说（16 部）
 
 | 书名 | 规模 | 页数 | 仓库 |
 |---|--:|--:|---|
@@ -151,6 +151,7 @@
 | 道德經 | 81 章 · 约 5,454 字 | 30 | [daodejing-zhvt](https://github.com/jixian-guji/daodejing-zhvt) |
 | 潛夫論 | 10 卷 36 篇 · 约 4.52 万字 | 128 | [qianfuzhuan-zhvt](https://github.com/jixian-guji/qianfuzhuan-zhvt) |
 | 慎子 | 8 篇 · 约 6,204 字 | 20 | [shenzi-zhvt](https://github.com/jixian-guji/shenzi-zhvt) |
+| 昭明文選 | 48 类 · 463 章题 + 总目 | 1,002 | [wenxuan-zhvt](https://github.com/jixian-guji/wenxuan-zhvt) |
 
 
 ## 注音别册（2 部）
