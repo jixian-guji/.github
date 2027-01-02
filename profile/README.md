@@ -8,7 +8,7 @@
 
 <br>
 
-> **75 个仓库 · 74 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 12.6 万页**
+> **93 个仓库 · 92 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 13.6 万页**
 
 </div>
 
@@ -24,7 +24,7 @@
 </picture>
 
 <details>
-<summary>成品总目录（74 部书）</summary>
+<summary>成品总目录（92 部书）</summary>
 
 全部书目、卷数与页数见下方各分类表；每部书的排版细节、验收成绩单与重编方法见其仓库 README。
 
@@ -152,6 +152,36 @@
 | 潛夫論 | 10 卷 36 篇 · 约 4.52 万字 | 128 | [qianfuzhuan-zhvt](https://github.com/jixian-guji/qianfuzhuan-zhvt) |
 | 慎子 | 8 篇 · 约 6,204 字 | 20 | [shenzi-zhvt](https://github.com/jixian-guji/shenzi-zhvt) |
 | 昭明文選 | 48 类 · 463 章题 + 总目 | 1,002 | [wenxuan-zhvt](https://github.com/jixian-guji/wenxuan-zhvt) |
+
+## 道藏（10 部）
+
+| 书名 | 规模 | 页数 | 仓库 |
+|---|--:|--:|---|
+| 雲笈七籤 | 四册 · 道教类书 | 2,424 | [yunjiqiqian-zhvt](https://github.com/jixian-guji/yunjiqiqian-zhvt) |
+| 沖虛至德真經解 | 20 卷 20 篇 | 248 | [chongxuzhidezhenjingjie-zhvt](https://github.com/jixian-guji/chongxuzhidezhenjingjie-zhvt) |
+| 南華真經 | 33 篇 | 181 | [nanhuazhenjing-zhvt](https://github.com/jixian-guji/nanhuazhenjing-zhvt) |
+| 周易參同契 | 目录 3 条 | 20 | [zhouyicantongqi-zhvt](https://github.com/jixian-guji/zhouyicantongqi-zhvt) |
+| 悟真篇 | 目录 34 条 · 篇目独占半叶 | 49 | [wuzhenpian-zhvt](https://github.com/jixian-guji/wuzhenpian-zhvt) |
+| 抱朴子外篇 | 50 卷 2 篇 | 238 | [baopuziwaipian-zhvt](https://github.com/jixian-guji/baopuziwaipian-zhvt) |
+| 文子纘義 | 目录 25 条 | 185 | [wenzizuanyi-zhvt](https://github.com/jixian-guji/wenzizuanyi-zhvt) |
+| 碧苑壇經 | 目录 29 条 | 126 | [biyuantanjing-zhvt](https://github.com/jixian-guji/biyuantanjing-zhvt) |
+| 神仙傳 | 目录 95 条 · 每传独占半叶 | 115 | [shenxianzhuan-zhvt](https://github.com/jixian-guji/shenxianzhuan-zhvt) |
+| 黃帝陰符經注 | 3 卷 5 章 | 20 | [huangdiyinfujingzhu-zhvt](https://github.com/jixian-guji/huangdiyinfujingzhu-zhvt) |
+> 以上 18 部每仓均含**繁体正本**与**简体快照**两套成品，页数为繁体正本正文页实测值（另各有独立封面总目）；书口章题统一用完整书名。
+
+## 佛藏（8 部）
+
+| 书名 | 规模 | 页数 | 仓库 |
+|---|--:|--:|---|
+| 五燈會元 | 20 卷 · 藏外全本 | 1,828 | [wudenghuiyuan-zhvt](https://github.com/jixian-guji/wudenghuiyuan-zhvt) |
+| 指月錄 | 32 卷 · 续藏经本 | 1,306 | [zhiyuelu-zhvt](https://github.com/jixian-guji/zhiyuelu-zhvt) |
+| 景德傳燈錄 | 30 卷 · CBETA 本 | 1,042 | [jingdechuandenglu-zhvt](https://github.com/jixian-guji/jingdechuandenglu-zhvt) |
+| 高僧傳 | 14 卷 · CBETA 本 | 356 | [gaosengzhuan-zhvt](https://github.com/jixian-guji/gaosengzhuan-zhvt) |
+| 續高僧傳 | 30 卷 · CBETA 本 | 959 | [xugaosengzhuan-zhvt](https://github.com/jixian-guji/xugaosengzhuan-zhvt) |
+| 宋高僧傳 | 30 卷 · CBETA 本 | 667 | [songgaosengzhuan-zhvt](https://github.com/jixian-guji/songgaosengzhuan-zhvt) |
+| 大明高僧傳 | 8 卷 · CBETA 本 | 118 | [daminggaosengzhuan-zhvt](https://github.com/jixian-guji/daminggaosengzhuan-zhvt) |
+| 海東高僧傳 | 2 卷 · CBETA 本 | 31 | [haidonggaosengzhuan-zhvt](https://github.com/jixian-guji/haidonggaosengzhuan-zhvt) |
+> 以上 18 部每仓均含**繁体正本**与**简体快照**两套成品，页数为繁体正本正文页实测值（另各有独立封面总目）；书口章题统一用完整书名。
 
 
 ## 注音别册（2 部）
