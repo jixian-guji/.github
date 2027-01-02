@@ -26,6 +26,11 @@
 <details>
 <summary>成品总目录（92 部书）</summary>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/catalog-dark.png">
+  <img alt="集贤古籍工程成品总目录：8 类 91 部书、13.6 万页，含道藏 10 部与佛藏 8 部" src="images/catalog.png" width="100%">
+</picture>
+
 全部书目、卷数与页数见下方各分类表；每部书的排版细节、验收成绩单与重编方法见其仓库 README。
 
 </details>
