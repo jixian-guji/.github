@@ -8,7 +8,7 @@
 
 <br>
 
-> **93 个仓库 · 92 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 13.6 万页**
+> **94 个仓库 · 93 部书 · 二十四史 3,171 卷 / 64,797 页 · 全部成品逾 13.7 万页**
 
 </div>
 
@@ -24,11 +24,11 @@
 </picture>
 
 <details>
-<summary>成品总目录（92 部书）</summary>
+<summary>成品总目录（93 部书）</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/catalog-dark.png">
-  <img alt="集贤古籍工程成品总目录：8 类 91 部书、13.6 万页，含道藏 10 部与佛藏 8 部" src="images/catalog.png" width="100%">
+  <img alt="集贤古籍工程成品总目录：8 类 92 部书、13.7 万页，含道藏 10 部与佛藏 9 部" src="images/catalog.png" width="100%">
 </picture>
 
 全部书目、卷数与页数见下方各分类表；每部书的排版细节、验收成绩单与重编方法见其仓库 README。
@@ -172,9 +172,9 @@
 | 碧苑壇經 | 目录 29 条 | 126 | [biyuantanjing-zhvt](https://github.com/jixian-guji/biyuantanjing-zhvt) |
 | 神仙傳 | 目录 95 条 · 每传独占半叶 | 115 | [shenxianzhuan-zhvt](https://github.com/jixian-guji/shenxianzhuan-zhvt) |
 | 黃帝陰符經注 | 3 卷 5 章 | 20 | [huangdiyinfujingzhu-zhvt](https://github.com/jixian-guji/huangdiyinfujingzhu-zhvt) |
-> 以上 18 部每仓均含**繁体正本**与**简体快照**两套成品，页数为繁体正本正文页实测值（另各有独立封面总目）；书口章题统一用完整书名。
+> 道藏与佛藏共 19 部每仓均含**繁体正本**与**简体快照**两套成品，页数为繁体正本正文页实测值（另各有独立封面总目）；书口章题统一用完整书名。
 
-## 佛藏（8 部）
+## 佛藏（9 部）
 
 | 书名 | 规模 | 页数 | 仓库 |
 |---|--:|--:|---|
@@ -186,7 +186,8 @@
 | 宋高僧傳 | 30 卷 · CBETA 本 | 667 | [songgaosengzhuan-zhvt](https://github.com/jixian-guji/songgaosengzhuan-zhvt) |
 | 大明高僧傳 | 8 卷 · CBETA 本 | 118 | [daminggaosengzhuan-zhvt](https://github.com/jixian-guji/daminggaosengzhuan-zhvt) |
 | 海東高僧傳 | 2 卷 · CBETA 本 | 31 | [haidonggaosengzhuan-zhvt](https://github.com/jixian-guji/haidonggaosengzhuan-zhvt) |
-> 以上 18 部每仓均含**繁体正本**与**简体快照**两套成品，页数为繁体正本正文页实测值（另各有独立封面总目）；书口章题统一用完整书名。
+| 大方廣佛華嚴經 | 60 卷 · 晋译本 | 1,458 | [dafangguangfohuayanjing-zhvt](https://github.com/jixian-guji/dafangguangfohuayanjing-zhvt) |
+> 道藏与佛藏共 19 部每仓均含**繁体正本**与**简体快照**两套成品，页数为繁体正本正文页实测值（另各有独立封面总目）；书口章题统一用完整书名。
 
 
 ## 注音别册（2 部）
